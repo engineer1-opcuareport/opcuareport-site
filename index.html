@@ -26,7 +26,23 @@
       <div class="wrap">
         <h1>Every roll reported automatically.</h1>
         <p class="lead">opcuareport connects to your gauge's OPC UA server, follows each roll from start to finish and writes its report as soon as the roll ends, with no one at the PC.</p>
-        <a class="btn" href="#download">Download version 2.0.1</a>
+        <a class="btn" href="#download">Download version 2.9.0</a>
+      </div>
+    </section>
+
+    <section id="line" class="band">
+      <div class="wrap">
+        <h2>From resin to a reported roll</h2>
+        <p class="muted">Resin is melted, cast into film and cooled. The gauge scans the film as it runs, and when the winder changes rolls, that roll's report is ready.</p>
+      </div>
+      <div class="plant">
+        <div class="plant-scroll" tabindex="0" role="group" aria-label="Film line animation">
+          <svg id="plant" viewBox="0 0 1240 440" role="img" aria-label="Animation of a cast film line: resin goes through an extruder and die onto chill rolls, a gauge scans the film's thickness, and a turret winder winds it into rolls. The gauge sends its data to a PC, which adds a report each time a roll is finished."></svg>
+        </div>
+        <div class="plant-bar">
+          <p class="muted small">Simplified illustration, not to scale.</p>
+          <button id="plant-toggle" type="button" hidden>Pause animation</button>
+        </div>
       </div>
     </section>
 
@@ -49,6 +65,22 @@
           <h3>Fits your gauge</h3>
           <p>Lists every tag your gauge offers, so the report layout can be set up for your gauge without a site visit.</p>
         </div>
+        <div class="card">
+          <h3>Shift reports</h3>
+          <p>Choose how the factory runs, such as 3 shifts or 1 shift. Get an Excel or PDF file per shift, week or month.</p>
+        </div>
+        <div class="card">
+          <h3>Reports for any period</h3>
+          <p>Make one report for a week, month, year or any dates, from a record of the last 2 years.</p>
+        </div>
+        <div class="card">
+          <h3>Sub-rolls</h3>
+          <p>Slitting a roll side by side? Get one report that lists every sub-roll, or a separate report for each.</p>
+        </div>
+        <div class="card">
+          <h3>Simple settings</h3>
+          <p>Operators choose the customer, product and shift pattern from lists. The gauge and report setup is behind a password.</p>
+        </div>
       </div>
     </section>
 
@@ -57,10 +89,10 @@
         <h2>Download</h2>
         <div class="download">
           <div>
-            <p class="version">Version 2.0.1</p>
-            <p class="muted">Windows 10 / 11, 64-bit &middot; Installer, about 19 MB</p>
+            <p class="version">Version 2.9.0</p>
+            <p class="muted">Windows 10 / 11, 64-bit &middot; Installer, about 22 MB</p>
           </div>
-          <a class="btn" href="downloads/opcuareport-Setup-2.0.1.exe" download>Download installer</a>
+          <a class="btn" href="downloads/opcuareport-Setup-2.9.0.exe" download>Download installer</a>
         </div>
         <p class="muted small">Runs without a licence, but reports show only the roll number and times until a licence is installed. See <a href="#licence">Licence</a>.</p>
       </div>
@@ -69,8 +101,8 @@
     <section id="install" class="wrap">
       <h2>Install</h2>
       <ol class="steps">
-        <li>Run <code>opcuareport-Setup-2.0.1.exe</code> <strong>as administrator</strong>. It installs to <code>C:\opcuareport</code> and starts the program automatically.</li>
-        <li>Open <code>C:\opcuareport\configuration.txt</code> in Notepad (as administrator) and enter the gauge's IP address.</li>
+        <li>Run <code>opcuareport-Setup-2.9.0.exe</code> <strong>as administrator</strong>. It installs to <code>C:\opcuareport</code> and starts the program automatically.</li>
+        <li>Open <em>opcuareport Settings</em> from the desktop or Start menu. On the <strong>Setup</strong> tab, unlock with the setup password, enter the gauge's IP address and the report folder, and press <strong>Save</strong>.</li>
         <li>On the gauge, move the <em>opcuareport</em> certificate from <strong>Rejected</strong> to <strong>Trusted</strong>.</li>
         <li>Install your licence (below).</li>
         <li>Check the log: Start menu &gt; <em>opcuareport log</em>. It should show <code>Connected to opc.tcp://...</code></li>
@@ -82,7 +114,7 @@
         <h2>Licence</h2>
         <p>Each licence is for one PC and lasts 6 months.</p>
         <ol class="steps">
-          <li>On the PC, open a command prompt and run <code>C:\opcuareport\opcuareport.exe --machine-id</code>. A report made without a licence also shows the machine ID.</li>
+          <li>On the PC, open <em>opcuareport Settings</em>, go to the <strong>Licence</strong> tab and press <strong>Copy machine ID</strong>. A report made without a licence also shows the machine ID.</li>
           <li>Email the machine ID and your company name to <a href="mailto:contact@opcuareport.com?subject=opcuareport%20licence%20request">contact@opcuareport.com</a>.</li>
           <li>Copy the <code>license.txt</code> you receive to <code>C:\opcuareport\</code>. It applies from the next roll. No restart is needed.</li>
         </ol>
@@ -91,6 +123,20 @@
 
     <section id="changelog" class="wrap">
       <h2>Changelog</h2>
+      <article class="release">
+        <h3>2.9.0</h3>
+        <p class="muted small">Everything new since 2.0.1.</p>
+        <ul>
+          <li>Settings window: change settings without editing a file. Changes apply from the next roll, without a restart.</li>
+          <li>Customer, product and shift pattern are chosen from lists that anyone can edit. Only the Setup tab needs the password.</li>
+          <li>Shift reports in Excel and PDF, one file per shift, week or month.</li>
+          <li>Reports on demand for a week, month, year or any dates.</li>
+          <li>Sub-rolls: one report listing them all, or one for each.</li>
+          <li>Several profile graphs in one report, for lines with more than one gauge.</li>
+          <li>Each roll's reports have their own folder, and the end time in the file name, so a roll number used again never replaces an earlier report.</li>
+          <li>Licence details and days left are shown in the settings window.</li>
+        </ul>
+      </article>
       <article class="release">
         <h3>2.0.1</h3>
         <ul>
@@ -113,5 +159,6 @@
   <footer class="wrap muted small">
     &copy; 2026 opcuareport &middot; <a href="mailto:contact@opcuareport.com">contact@opcuareport.com</a>
   </footer>
+  <script src="plant.js"></script>
 </body>
 </html>

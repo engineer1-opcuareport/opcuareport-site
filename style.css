@@ -85,3 +85,59 @@ h3 { margin: 0 0 8px; }
 .muted { color: var(--muted); }
 .small { font-size: 0.9rem; }
 footer { padding-top: 24px; padding-bottom: 32px; border-top: 1px solid var(--line); }
+
+/* Film line animation (plant.js) */
+:root {
+  --pl-machine: #c3ccd6; --pl-edge: #7d8a99; --pl-steel: #e6ebf0; --pl-film: #3b9ae1;
+  --pl-melt: #f08a24; --pl-panel: #ffffff; --pl-beam: #d43f3a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --pl-machine: #3a4757; --pl-edge: #8493a5; --pl-steel: #566577; --pl-film: #62b5f5;
+    --pl-melt: #f79a3e; --pl-panel: #11161c; --pl-beam: #ff6b63;
+  }
+}
+.plant { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+.plant-scroll { overflow-x: auto; }
+.plant svg { display: block; width: 100%; min-width: 820px; height: auto; }
+.plant-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; }
+.plant-bar p { margin: 0; }
+.plant-bar button {
+  font: inherit; font-size: 0.9rem; color: var(--text); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 6px; padding: 6px 14px; cursor: pointer;
+}
+.pl-floor { stroke: var(--pl-edge); stroke-width: 2; }
+.pl-machine, .pl-die { fill: var(--pl-machine); stroke: var(--pl-edge); stroke-width: 1.5; }
+.pl-frame, .pl-post { fill: none; stroke: var(--pl-machine); stroke-width: 6; }
+.pl-hopper { fill: var(--pl-steel); stroke: var(--pl-edge); stroke-width: 1.5; }
+.pl-resin { fill: var(--pl-film); opacity: .35; }
+.pl-pellet { fill: var(--pl-film); }
+.pl-screw { stroke: var(--pl-edge); stroke-width: 4; }
+.pl-screw-shaft { fill: var(--pl-edge); }
+.pl-heat, .pl-packet { fill: var(--pl-melt); }
+.pl-chill, .pl-roller { fill: var(--pl-steel); stroke: var(--pl-edge); stroke-width: 2; }
+.pl-spoke { stroke: var(--pl-edge); stroke-width: 2; }
+.pl-hub { fill: var(--pl-edge); }
+.pl-arm { stroke: var(--pl-edge); stroke-width: 12; stroke-linecap: round; }
+.pl-wound { fill: var(--pl-film); }
+.pl-ring { fill: none; stroke: var(--pl-panel); stroke-opacity: .45; stroke-width: 1.5; }
+.pl-core { fill: var(--pl-steel); stroke: var(--pl-edge); stroke-width: 2; }
+.pl-film { fill: none; stroke-width: 4; }
+.pl-shine { fill: none; stroke: var(--pl-panel); stroke-opacity: .7; stroke-width: 1.5; stroke-dasharray: 22 58; }
+.pl-melt { stroke: var(--pl-melt); stroke-width: 7; stroke-linecap: round; }
+.pl-s-melt { stop-color: var(--pl-melt); }
+.pl-s-film { stop-color: var(--pl-film); }
+.pl-s-cold { stop-color: var(--pl-steel); }
+.pl-head { fill: var(--accent); }
+.pl-panel { fill: var(--pl-panel); stroke: var(--line); stroke-width: 1.5; }
+.pl-web { stroke: var(--pl-film); stroke-width: 4; }
+.pl-beam { stroke: var(--pl-beam); stroke-width: 2; }
+.pl-link { fill: none; stroke: var(--pl-edge); stroke-width: 2; stroke-dasharray: 5 5; }
+.pl-axis { fill: none; stroke: var(--pl-edge); stroke-width: 1.5; }
+.pl-target { stroke: var(--pl-edge); stroke-width: 1; stroke-dasharray: 4 4; }
+.pl-line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.pl-text { fill: var(--text); font-size: 15px; }
+.pl-strong { font-weight: 700; }
+.pl-sheet { fill: #ffffff; stroke: var(--pl-edge); }
+.pl-sheet-text { fill: #1c2430; font-size: 12.5px; font-weight: 700; }
+.pl-sheet-line { stroke: #b8c1cc; stroke-width: 3; }
