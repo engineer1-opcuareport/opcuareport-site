@@ -26,7 +26,7 @@
       <div class="wrap">
         <h1>Every roll reported automatically.</h1>
         <p class="lead">opcuareport connects to your gauge's OPC UA server, follows each roll from start to finish and writes its report as soon as the roll ends, with no one at the PC.</p>
-        <a class="btn" href="#download">Download version 2.9.0</a>
+        <a class="btn" href="#download">Download version 2.10.0</a>
       </div>
     </section>
 
@@ -75,7 +75,7 @@
         </div>
         <div class="card">
           <h3>Sub-rolls</h3>
-          <p>Slitting a roll side by side? Get one report that lists every sub-roll, or a separate report for each.</p>
+          <p>Slitting a roll side by side? Get one report that lists every sub-roll, or a separate report for each, numbered 56-1, 56-2 or with running numbers 56, 57, 58.</p>
         </div>
         <div class="card">
           <h3>Simple settings</h3>
@@ -89,10 +89,10 @@
         <h2>Download</h2>
         <div class="download">
           <div>
-            <p class="version">Version 2.9.0</p>
+            <p class="version">Version 2.10.0</p>
             <p class="muted">Windows 10 / 11, 64-bit &middot; Installer, about 22 MB</p>
           </div>
-          <a class="btn" href="downloads/opcuareport-Setup-2.9.0.exe" download>Download installer</a>
+          <a class="btn" href="downloads/opcuareport-Setup-2.10.0.exe" download>Download installer</a>
         </div>
         <p class="muted small">Runs without a licence, but reports show only the roll number and times until a licence is installed. See <a href="#licence">Licence</a>.</p>
       </div>
@@ -101,7 +101,7 @@
     <section id="install" class="wrap">
       <h2>Install</h2>
       <ol class="steps">
-        <li>Run <code>opcuareport-Setup-2.9.0.exe</code> <strong>as administrator</strong>. It installs to <code>C:\opcuareport</code> and starts the program automatically.</li>
+        <li>Run <code>opcuareport-Setup-2.10.0.exe</code> <strong>as administrator</strong>. It installs to <code>C:\opcuareport</code> and starts the program automatically.</li>
         <li>Open <em>opcuareport Settings</em> from the desktop or Start menu. On the <strong>Setup</strong> tab, unlock with the setup password, enter the gauge's IP address and the report folder, and press <strong>Save</strong>.</li>
         <li>On the gauge, move the <em>opcuareport</em> certificate from <strong>Rejected</strong> to <strong>Trusted</strong>.</li>
         <li>Install your licence (below).</li>
@@ -123,6 +123,13 @@
 
     <section id="changelog" class="wrap">
       <h2>Changelog</h2>
+      <article class="release">
+        <h3>2.10.0</h3>
+        <ul>
+          <li>Running roll numbers for sub-rolls: 56, 57, 58, then 59, instead of 56-1, 56-2, 56-3. Choose either on the Setup tab; the suffix stays the default.</li>
+          <li>Optional: write the next roll number to a tag of the gauge after each roll. Off unless a tag is set. So far tested with a simulated gauge only, so try it on yours first.</li>
+        </ul>
+      </article>
       <article class="release">
         <h3>2.9.0</h3>
         <p class="muted small">Everything new since 2.0.1.</p>
