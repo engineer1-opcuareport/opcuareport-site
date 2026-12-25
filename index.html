@@ -26,7 +26,7 @@
       <div class="wrap">
         <h1>Every roll reported automatically.</h1>
         <p class="lead">opcuareport connects to your gauge's OPC UA server, follows each roll from start to finish and writes its report as soon as the roll ends, with no one at the PC.</p>
-        <a class="btn" href="#download">Download version 2.10.0</a>
+        <a class="btn" href="#download">Download version 2.11.0</a>
       </div>
     </section>
 
@@ -78,6 +78,10 @@
           <p>Slitting a roll side by side? Get one report that lists every sub-roll, or a separate report for each, numbered 56-1, 56-2 or with running numbers 56, 57, 58.</p>
         </div>
         <div class="card">
+          <h3>Abnormal rolls stand out</h3>
+          <p>The average GSM is colored when it is past the gauge's own alert or alarm limits. Good rolls get no color, so you only look where it matters.</p>
+        </div>
+        <div class="card">
           <h3>Simple settings</h3>
           <p>Operators choose the customer, product and shift pattern from lists. The gauge and report setup is behind a password.</p>
         </div>
@@ -89,10 +93,10 @@
         <h2>Download</h2>
         <div class="download">
           <div>
-            <p class="version">Version 2.10.0</p>
+            <p class="version">Version 2.11.0</p>
             <p class="muted">Windows 10 / 11, 64-bit &middot; Installer, about 22 MB</p>
           </div>
-          <a class="btn" href="downloads/opcuareport-Setup-2.10.0.exe" download>Download installer</a>
+          <a class="btn" href="downloads/opcuareport-Setup-2.11.0.exe" download>Download installer</a>
         </div>
         <p class="muted small">Runs without a licence, but reports show only the roll number and times until a licence is installed. See <a href="#licence">Licence</a>.</p>
       </div>
@@ -101,7 +105,7 @@
     <section id="install" class="wrap">
       <h2>Install</h2>
       <ol class="steps">
-        <li>Run <code>opcuareport-Setup-2.10.0.exe</code> <strong>as administrator</strong>. It installs to <code>C:\opcuareport</code> and starts the program automatically.</li>
+        <li>Run <code>opcuareport-Setup-2.11.0.exe</code> <strong>as administrator</strong>. It installs to <code>C:\opcuareport</code> and starts the program automatically.</li>
         <li>Open <em>opcuareport Settings</em> from the desktop or Start menu. On the <strong>Setup</strong> tab, unlock with the setup password, enter the gauge's IP address and the report folder, and press <strong>Save</strong>.</li>
         <li>On the gauge, move the <em>opcuareport</em> certificate from <strong>Rejected</strong> to <strong>Trusted</strong>.</li>
         <li>Install your licence (below).</li>
@@ -123,6 +127,14 @@
 
     <section id="changelog" class="wrap">
       <h2>Changelog</h2>
+      <article class="release">
+        <h3>2.11.0</h3>
+        <ul>
+          <li>The average GSM is colored on the PDF and Excel reports when it is past a limit: yellow for a warning, red for an alarm. A good value gets no color. This is on by default, also after an upgrade.</li>
+          <li>The limits come from the gauge's recipe: its alert limits are the warning, its alarm limits the alarm. You can enter your own limits instead, choose the colors, or switch it off on the new Highlight tab.</li>
+          <li>After installing, compare the limits on the Highlight tab with the gauge's screen. If they don't match, change the unit from GSM to %. So far tested with a simulated gauge only.</li>
+        </ul>
+      </article>
       <article class="release">
         <h3>2.10.0</h3>
         <ul>
